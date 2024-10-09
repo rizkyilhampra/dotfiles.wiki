@@ -1,4 +1,1 @@
-## Browser
-
-- [[Thorium]]
-- [[Zen Browser]]
+- [[Browser]]
