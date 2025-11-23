@@ -1,3 +1,3 @@
-- [[Thorium]]
-- [[Zen Browser]]
-- [[Chromium]]
+- [[dotfiles-wiki/Thorium]]
+- [[dotfiles-wiki/Zen Browser]]
+- [[dotfiles-wiki/Chromium]]

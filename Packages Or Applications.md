@@ -1,1 +1,1 @@
-- [[Browser]]
+- [[dotfiles-wiki/Browser]]

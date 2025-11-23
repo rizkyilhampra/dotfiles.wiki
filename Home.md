@@ -1,1 +1,1 @@
-[[Packages Or Applications]]
+[[dotfiles-wiki/Packages Or Applications]]
